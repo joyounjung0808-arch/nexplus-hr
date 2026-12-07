@@ -5,3 +5,5 @@
 - 웹 주소: https://joyounjung0808-arch.github.io/nexplus-hr/
 - 작성 내용은 각자의 브라우저에만 저장되며 서버로 전송되지 않습니다.
 - 페이지 수정: `index.html` 을 고친 뒤 커밋·푸시하면 1~2분 뒤 웹에 반영됩니다.
+
+- QR 코드: qr.png (인쇄용), qr.svg (확대해도 깨지지 않음)
